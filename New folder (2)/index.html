@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WonderKids Academy | Fun Learning Portal for Kids (Class 1 - 5)</title>
+  <meta name="description" content="A colorful, friendly, animated learning portal for school kids featuring English ABCs & Sentences, Maths Counting, Addition, Fractions & Times Tables, Hindi Varnmala & Words, slow EVS Explainer Videos, and Moral Stories.">
+  
+  <!-- Google Fonts: Fredoka for rounded headers, Quicksand for clean body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@500;600;700&family=Yatra+One&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Ambient Floating Background Animation -->
+  <div class="sky-background" aria-hidden="true">
+    <div class="cloud cloud-1">☁️</div>
+    <div class="cloud cloud-2">☁️</div>
+    <div class="cloud cloud-3">☁️</div>
+    <div class="cloud cloud-4">☁️</div>
+    <div class="star star-1">⭐</div>
+    <div class="star star-2">✨</div>
+    <div class="star star-3">🌟</div>
+    <div class="star star-4">✨</div>
+  </div>
+
+  <!-- Main App Shell -->
+  <div id="app" class="app-container">
+    <!-- Navbar will be rendered here -->
+    <header id="navbar-container"></header>
+
+    <!-- Dynamic View Main Content -->
+    <main id="main-content" class="main-content-area" role="main"></main>
+
+    <!-- Persistent Mascot Floating Guide -->
+    <div id="mascot-widget-container"></div>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="footer-icon">🏫</span>
+          <span class="footer-title">WonderKids Academy</span>
+        </div>
+        <p class="footer-tagline">Nurturing young minds through curiosity, kindness, and joyful learning!</p>
+        <div class="footer-links">
+          <button class="footer-link-btn" onclick="window.appState.navigateTo('home')">Home</button>
+          <button class="footer-link-btn" onclick="window.appState.navigateTo('stories')">Little Stories</button>
+          <button class="footer-link-btn" onclick="window.appState.navigateTo('badges')">My Badges 🌟</button>
+          <button class="footer-link-btn" onclick="window.appState.navigateTo('parents')">For Parents & Teachers 👨‍👩‍👧</button>
+        </div>
+        <p class="footer-copy">© 2026 WonderKids Academy • Safe & Kid-Friendly Learning Portal</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Application Scripts -->
+  <script src="js/data/curriculumData.js"></script>
+  <script src="js/data/storiesData.js"></script>
+  <script src="js/data/mascotQuotes.js"></script>
+  <script src="js/utils/soundEffects.js"></script>
+  <script src="js/utils/speechSynth.js"></script>
+  <script src="js/utils/confetti.js"></script>
+  <script src="js/components/Navbar.js"></script>
+  <script src="js/components/MascotWidget.js"></script>
+  <script src="js/views/HomeView.js"></script>
+  <script src="js/views/SubjectGridView.js"></script>
+  <script src="js/views/LessonView.js"></script>
+  <script src="js/views/StoriesView.js"></script>
+  <script src="js/views/StoryDetailView.js"></script>
+  <script src="js/views/ArtStudioView.js"></script>
+  <script src="js/views/BadgesView.js"></script>
+  <script src="js/views/ParentsView.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

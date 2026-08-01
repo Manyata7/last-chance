@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "wonder-kids-academy",
+  "cleanUrls": true,
+  "routes": [
+    { "src": "/(.*)", "dest": "/$1" }
+  ]
+}

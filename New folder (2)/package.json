@@ -1,0 +1,29 @@
+{
+  "name": "wonder-kids-academy",
+  "version": "1.0.0",
+  "description": "Fun, interactive, and colorful learning portal for primary school kids (Class 1 - 5).",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "dev": "python -m http.server 8080",
+    "build": "echo \"No build step required for static site.\""
+  },
+  "keywords": [
+    "education",
+    "kids-learning",
+    "primary-school",
+    "interactive-learning",
+    "moral-stories",
+    "wonderkids"
+  ],
+  "author": "WonderKids Academy Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Manyata7/wondder-kids-academy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Manyata7/wondder-kids-academy/issues"
+  },
+  "homepage": "https://github.com/Manyata7/wondder-kids-academy#readme"
+}
